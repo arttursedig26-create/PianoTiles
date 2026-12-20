@@ -1,0 +1,23 @@
+; Piano Tiles - Godot 4 project
+config_version=5
+
+[application]
+config/name="Piano Tiles"
+run/main_scene="res://Main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/description="An offline rhythm game. Tap the tiles in time with original piano melodies."
+config/icon="res://icon.svg"
+
+[display]
+window/size/viewport_width=480
+window/size/viewport_height=854
+window/size/window_width_override=480
+window/size/window_height_override=854
+window/stretch/mode="canvas_items"
+window/handheld/orientation=1
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.035, 0.047, 0.09, 1)
