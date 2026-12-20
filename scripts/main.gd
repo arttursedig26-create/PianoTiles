@@ -86,7 +86,7 @@ func make_music(song_id: int) -> AudioStreamWAV:
         var t := float(i) / float(rate)
         var beat_index := int(maxf(0.0, t - 1.0) / beat)
         var age := t - (1.0 + float(beat_index) * beat)
-        var semitone := notes[beat_index % notes.size()] + (12 if int(beat_index / 8) % 2 == 1 else 0)
+        var semitone: int = int(notes[beat_index % notes.size()]) + (12 if int(beat_index / 8) % 2 == 1 else 0)
         var frequency := root * pow(2.0, float(semitone) / 12.0)
         var env := 0.0
         if age >= 0.0 and age < 0.52:
